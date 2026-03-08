@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cd37956f-6e32-4dc2-94fa-394f008555ed",
+    "nombre": "Rosell",
+    "telefono": "958178427",
+    "personas": 2,
+    "fecha": "2026-03-06",
+    "hora": "19:00",
+    "notas": "I have crustasians allergies",
+    "createdAt": 1772854737451
+  },
+  {
+    "id": "7259f722-c2e7-4db5-b72a-bf08f7dda793",
+    "nombre": "Rosell el Boss",
+    "telefono": "958178427",
+    "personas": 2,
+    "fecha": "2026-03-07",
+    "hora": "19:00",
+    "notas": "Hola dedes la app",
+    "createdAt": 1772930044122
+  },
+  {
+    "id": "188b8bfe-2a53-4878-bb96-3d25e555b0b0",
+    "nombre": "Lisa",
+    "telefono": "+51 957367734",
+    "personas": 10,
+    "fecha": "2026-03-20",
+    "hora": "20:00",
+    "notas": "Monday will be my Birthday! No lo arruinen, por favor.",
+    "createdAt": 1772930324601
+  },
+  {
+    "id": "qa-wa-fail-1d740e20",
+    "nombre": "QA Control",
+    "telefono": "+51958178427",
+    "personas": 2,
+    "fecha": "2026-03-18",
+    "hora": "20:15",
+    "notas": "test controlado",
+    "createdAt": 1772912519000
+  }
+]
